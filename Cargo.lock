@@ -476,7 +476,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "yazi-prebuilt"
+name = "manfil-prebuilt"
 version = "0.1.0"
 dependencies = [
  "anyhow",

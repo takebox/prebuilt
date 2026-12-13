@@ -1,6 +1,6 @@
 # Prebuilt
 
-This repo is used to place the pre-built assets of [Yazi](https://github.com/sxyazi/yazi).
+This repo is used to place the pre-built assets of [Manfil](https://github.com/takebox/manfil).
 
 ```bash
 cargo run --features build_deps
